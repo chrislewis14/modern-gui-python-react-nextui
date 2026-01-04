@@ -15,9 +15,6 @@ HypeUi is a Python library for creating native web GUIs with an emphasis on simp
 
 The main goal of HypeUi is to provide developers with a Python-based toolkit to create web GUIs that feel native, all while leveraging the power of modern front-end frameworks.
 
-
-![demo](https://github.com/OxynDev/HypeUi/blob/main/demo_.png?raw=true)
-
 ## Installation
 
 ```bash
@@ -28,8 +25,6 @@ pip install hypeui
 
 # Getting Started
 Here's an example code snippet to help you get started with HypeUi:
-
-[Example](https://github.com/OxynDev/HypeUi/blob/main/test.py)
 
 ```python
 from hypeUI.hypeUI.hypeui import *
